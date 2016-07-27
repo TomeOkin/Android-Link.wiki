@@ -140,12 +140,77 @@
 - [GDE: Android][queencodemonkey_gde_android]  
 - [github][queencodemonkey_github] [google+][queencodemonkey_google_plus] [blog][queencodemonkey_blog] [caster][queencodemonkey_caster] [speakerdeck][queencodemonkey_speakerdeck] [twitter][queencodemonkey_twitter]  
 
+**Rebecca Franks**  
+- [GDE: Android][riggaroo_gde_android]  
+- [MaterialIntroTutorial][MaterialIntroTutorial]  
+- [github][riggaroo_github] [blog http][riggaroo_blog_http] [blog https][riggaroo_blog_https] [google+][riggaroo_google_plus] [twitter][riggaroo_twitter]  
+
+**Marcos Damasceno**  
+- [GDE: Android][marcospaulo_gde_android]  
+- [github][marcospaulo_github] [speakerdeck][marcospaulo_speakerdeck] [blog][marcospaulo_blog] [google+][marcospaulo_google_plus] [twitter][marcospaulo_twitter]  
+
+**Hassan Abid**  
+- [GDE: Android][hassanabidpk_gde_android]  
+- [blog][hassanabidpk_blog] [google+][hassanabidpk_google_plus] [github][hassanabidpk_github] [twitter][hassanabidpk_twitter]  
+
+**Taeho Kim**  
+- [GDE: Android][TaehoKim_gde_android]  
+- [blog][TaehoKim_blog] [github][TaehoKim_github] [google+][TaehoKim_google_plus] [twitter][TaehoKim_twitter]  
+
+**SeongUg Jung**  
+- [GDE: Android][SeongUgJung_gde_android]  
+- [blog][SeongUgJung_medium] [post][SeongUgJung_post] [google+][SeongUgJung_google_plus] [github][SeongUgJung_github] [slideshare][SeongUgJung_slideshare]  
+
+**Henry Tao**  
+- [GDE: Android][henrytao_me_gde_android]  
+- libraries: [smooth-app-bar-layout][smooth_app_bar_layout]  
+- [github][henrytao_me_github] [blog][henrytao_me_blog] [twitter][henrytao_me_twitter] [google+][henrytao_me_google_plus]  
+
+**Lisa Wray**  
+- [GDE: Android][lisawray_gde_android]  
+- libraries: [passwordview][passwordview]  
+- totorial: [fontbinding][fontbinding]  
+- [github][lisawray_github] [blog][lisawray_blog] [twitter][lisawray_twitter] [google+][lisawray_google_plus]  
+
+**Orhan Obut**  
+- [GDE: Android][orhanobut_gde_android]  
+- libraries: [logger][logger] [dialogplus][dialogplus] [hawk][hawk]  
+- [github][orhanobut_github] [blog][orhanobut_blog] [twitter][orhanobut_twitter] [google+][orhanobut_google_plus] [stackoverflow][orhanobut_stackoverflow]  
+
+**Hasan Hosgel**  
+- [GDE: Android][alosdev_gde_android]
+- [github][alosdev_github] [twitter][alosdev_twitter] [medium][alosdev_medium] [google+][alosdev_google_plus]  
+
+**Huỳnh Quang Thảo**  
+- [GDE: Android][hqt_gde_android]  
+- [github][hqt_github] [medium][hqt_medium] [google+][hqt_google_plus]  
+
+**Corey Latislaw**  
+- [GDE: Android][coreylatislaw_gde_android]  
+- [github][coreylatislaw_github] [blog][coreylatislaw_blog] [google+][coreylatislaw_google_plus] [twitter][coreylatislaw_twitter]  
+
+**Hieu Hua**  
+- [GDE: Android][rockerhieu_gde_android]  
+- libraries: [emojicon][emojicon]  
+- [github][rockerhieu_github] [google+][rockerhieu_google_plus] [blog][rockerhieu_blog]  
+
+**Scott Alexander-Bown**  
+- [GDE: Android][scottyab_gde_android]  
+- libraries: [secure-preferences][secure_preferences]  
+- [blog][scottyab_blog] [google+][scottyab_google_plus] [github][scottyab_github] [twitter][scottyab_twitter]  
+
+**Ataul Munim**  
+- [GDE: Android][ataulm_gde_android]  
+- [github][ataulm_github] [blog][ataulm_blog] [google+][ataulm_google_plus] [twitter][ataulm_twitter]  
+
+**Yonatan Levin**  
+- [GDE: Android][parahall_gde_android]  
+- [github][parahall_github] [google+][parahall_google_plus] [twitter][parahall_twitter] [slideshare][parahall_slideshare]  
 
 
 
-
-
-
+https://developers.google.com/experts/people/dario-mungoi  
+https://developers.google.com/experts/people/israel-ferrer-camacho.html  
 
 
 
@@ -361,5 +426,103 @@
 [queencodemonkey_blog]: http://www.randomlytyping.com/
 [queencodemonkey_speakerdeck]: https://speakerdeck.com/queencodemonkey
 
+[riggaroo_gde_android]: https://developers.google.com/experts/people/rebecca-franks
+[riggaroo_github]: https://github.com/riggaroo
+[riggaroo_twitter]: https://twitter.com/riggaroo
+[riggaroo_google_plus]: https://plus.google.com/+RebeccaFranksSA
+[riggaroo_blog_https]: https://riggaroo.co.za/
+[riggaroo_blog_http]: http://riggaroo.co.za/
+[MaterialIntroTutorial]: https://github.com/riggaroo/MaterialIntroTutorial
 
+[marcospaulo_gde_android]: https://developers.google.com/experts/people/marcos-damasceno
+[marcospaulo_github]: https://github.com/marcospaulo
+[marcospaulo_blog]: http://devforfun.ghost.io/
+[marcospaulo_speakerdeck]: https://speakerdeck.com/marcospaulo
+[marcospaulo_twitter]: https://twitter.com/@marcospaulosd
+[marcospaulo_google_plus]: https://plus.google.com/+marcospaulosd
 
+[hassanabidpk_gde_android]: https://developers.google.com/experts/people/hassan-abid
+[hassanabidpk_blog]: http://www.hassanabid.com/
+[hassanabidpk_github]: https://github.com/hassanabidpk
+[hassanabidpk_google_plus]: https://plus.google.com/+HassanAbid
+[hassanabidpk_twitter]: https://twitter.com/hassanabidpk
+
+[TaehoKim_gde_android]: https://developers.google.com/experts/people/taeho-kim
+[TaehoKim_blog]: http://androidhuman.com/
+[TaehoKim_twitter]: https://twitter.com/Androidhuman
+[TaehoKim_google_plus]: https://plus.google.com/+TaehoKim
+[TaehoKim_github]: https://github.com/kunny
+
+[SeongUgJung_gde_android]: https://developers.google.com/experts/people/seongug-jung
+[SeongUgJung_medium]: https://medium.com/@jsuch2362
+[SeongUgJung_post]: http://tosslab.github.io/
+[SeongUgJung_github]: https://github.com/ZeroBrain
+[SeongUgJung_google_plus]: https://plus.google.com/+SeongUgJung
+[SeongUgJung_slideshare]: http://www.slideshare.net/ssuser70b5b8/presentations
+
+[henrytao_me_gde_android]: https://developers.google.com/experts/people/henry-tao
+[henrytao_me_github]: https://github.com/henrytao-me
+[henrytao_me_blog]: http://henrytao.me/
+[henrytao_me_twitter]: https://twitter.com/henrytao_me
+[henrytao_me_google_plus]: https://plus.google.com/+HenryTao
+[smooth_app_bar_layout]: https://github.com/henrytao-me/smooth-app-bar-layout
+
+[lisawray_gde_android]: https://developers.google.com/experts/people/lisa-wray
+[lisawray_github]: https://github.com/lisawray
+[lisawray_blog]: http://www.xwray.com/
+[lisawray_twitter]: https://twitter.com/lisawrayz
+[lisawray_google_plus]: https://plus.google.com/+LisaWrayZeitouni
+[fontbinding]: https://github.com/lisawray/fontbinding
+[passwordview]: https://github.com/lisawray/passwordview
+
+[orhanobut_gde_android]: https://developers.google.com/experts/people/orhan-obut
+[orhanobut_github]: https://github.com/orhanobut
+[orhanobut_blog]: http://www.orhanobut.com/
+[orhanobut_twitter]: https://twitter.com/orhanobut
+[orhanobut_google_plus]: https://plus.google.com/+OrhanObut
+[orhanobut_stackoverflow]: http://stackoverflow.com/users/579671/orhan-obut
+[logger]: https://github.com/orhanobut/logger
+[dialogplus]: https://github.com/orhanobut/dialogplus
+[hawk]: https://github.com/orhanobut/hawk
+
+[alosdev_gde_android]: https://developers.google.com/experts/people/hasan-hosgel
+[alosdev_github]: https://github.com/alosdev
+[alosdev_twitter]: https://twitter.com/alosdev
+[alosdev_medium]: https://medium.com/@alosdev
+[alosdev_google_plus]: https://plus.google.com/+HasanHosgel
+
+[hqt_gde_android]: https://developers.google.com/experts/people/hu-nh-quang-th-o
+[hqt_github]: https://github.com/hqt
+[hqt_medium]: https://medium.com/@huynhquangthao
+[hqt_google_plus]: https://plus.google.com/+QuangTh%E1%BA%A3oHu%E1%BB%B3nh
+
+[coreylatislaw_gde_android]: https://developers.google.com/experts/people/corey-latislaw
+[coreylatislaw_github]: https://github.com/colabug
+[coreylatislaw_blog]: http://coreylatislaw.com/
+[coreylatislaw_google_plus]: https://plus.google.com/+CoreyLeighLatislaw
+[coreylatislaw_twitter]: https://twitter.com/corey_latislaw
+
+[rockerhieu_gde_android]: https://developers.google.com/experts/people/hieu-hua
+[rockerhieu_github]: https://github.com/rockerhieu
+[rockerhieu_google_plus]: https://plus.google.com/+HieuRocker
+[rockerhieu_blog]: http://rockerhieu.github.io/
+[emojicon]: https://github.com/rockerhieu/emojicon
+
+[scottyab_gde_android]: https://developers.google.com/experts/people/scott-alexander-bown
+[scottyab_blog]: https://scottyab.com/
+[scottyab_google_plus]: https://plus.google.com/+ScottAlexanderBown
+[scottyab_github]: https://github.com/scottyab
+[scottyab_twitter]: https://twitter.com/scottyab
+[secure_preferences]: https://github.com/scottyab/secure-preferences
+
+[ataulm_gde_android]: https://developers.google.com/experts/people/ataul-munim
+[ataulm_github]: https://github.com/ataulm
+[ataulm_blog]: http://ataulm.com/
+[ataulm_google_plus]: https://plus.google.com/+AtaulMunim
+[ataulm_twitter]: https://twitter.com/ataulm
+
+[parahall_gde_android]: https://developers.google.com/experts/people/yonatan-levin
+[parahall_github]: https://github.com/parahall
+[parahall_twitter]: https://twitter.com/parahall
+[parahall_slideshare]: http://www.slideshare.net/yoni1984/presentations
+[parahall_google_plus]: https://plus.google.com/+YonatanLevin
