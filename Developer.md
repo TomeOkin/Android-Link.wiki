@@ -63,6 +63,62 @@
 - contributor: [square/retrofit][square_retrofit] [square/okhttp][square_okhttp] [square/sqlbrite][square_sqlbrite] [square/picasso][square_picasso] [ReactiveX/RxAndroid][ReactiveX_RxAndroid]  
 - [blog][JakeWharton_blog] [github][JakeWharton_github] [google+][JakeWharton_google_plus] [twitter][JakeWharton_twitter]   
 
+**Somkiat Khitwongwattana**  
+- [GDE: Android][akexorcist_gde_android]  
+- [twitter][akexorcist_twitter] [google+][akexorcist_google_plus] [blog][akexorcist_blog]  
+
+**Dave Smith**  
+- [GDE: Android][devunwired_gde_android]  
+- totorials: [coordinated-effort][coordinated_effort] [recyclerview-playground][recyclerview_playground] [custom-touch-examples][custom_touch_examples] [custom-view-examples][custom_view_examples]  
+- [blog][devunwired_blog] [github][devunwired_github] [google_plus][devunwired_google_plus] [twitter][devunwired_twitter] [github_blog][devunwired_github_blog]  
+
+**Donn Felker**  
+- [GDE: Android][donnfelker_gde_android]  
+- [fragmentedpodcast][fragmentedpodcast] [android-bootstrap][android_bootstrap] [caster.io][caster_io]  
+- author: [Android Application Development For Dummies][Android_Application_Development_Dummies_Michael] [Android Tablet Application Development For Dummies][Android_Tablet_Application_Development_Dummies] [Android Developer Tools Essentials][Android_Developer_Tools_Essentials_Zipalign]  
+- [blog][donnfelker_blog] [github][donnfelker_github] [google+][donnfelker_google_plus] [twitter][donnfelker_twitter]  
+
+**Mark Allison**  
+- [GDE: Android][MarkAllison_gde_android]  
+- [StylingAndroid][StylingAndroid]  
+- [google+][MarkAllison_google_plus] [twitter][MarkAllison_twitter] [github][MarkAllison_github]  
+
+**Philippe Breault**  
+- [GDE: Android][pbreault_gde_android]  
+- [adb-idea][adb_idea] [pavlospt/Android-Studio-Tips-by-Philippe-Breault][Android_Studio_Tips_by_Philippe_Breault]  
+- [github][pbreault_github] [blog][pbreault_blog] [google+][pbreault_google_plus] [twitter][pbreault_twitter]  
+
+**Denis Neklyudov**  
+- [GDE: Android][nekdenis_gde_android]  
+- [apptractor][apptractor]  
+- [google+][nekdenis_google_plus] [twitter][nekdenis_twitter]  
+
+**Mustafa Ali**  
+- [GDE: Android][mustafa01ali_gde_android]  
+- [medium][mustafa01ali_medium] [google+][mustafa01ali_google_plus] [github][mustafa01ali_github]  
+
+**Roman Herasymenko**  
+- [GDE: Android][Aenterhy_gde_android]  
+- [Yalantis/FlipViewPager.Draco][FlipViewPager]  
+- [google+][Aenterhy_google_plus] [twitter][Aenterhy_twitter] [youtube][Aenterhy_youtube] [github][Aenterhy_github]  
+
+**Iñaki Villar**  
+- [GDE: Android][villar_gde_android]  
+- [Android Talks 2015/2016][Android_Talks_2015_2016]  
+- [github][villar_github] [google+][villar_google_plus] [twitter][villar_twitter]  
+
+**Murat Yener**  
+- [GDE: Android][yenerm_gde_android]  
+- author: Expert Android Studio  
+- [github][yenerm_github] [google+][yenerm_google_plus] [twitter][yenerm_twitter] [blog][yenerm_blog]  
+
+**Dmytro Danylyk**  
+- [GDE: Android][dmytrodanylyk_gde_android]  
+- idea plugins: [folding-plugin][folding_plugin]  
+- libraries: [shadow-layout][shadow_layout] [android-morphing-button][android_morphing_button] [android-process-button][android_process_button] [circular-progress-button][circular_progress_button]  
+- [github][dmytrodanylyk_github] [blog][dmytrodanylyk_blog] [google+][dmytrodanylyk_google_plus] [twitter][dmytrodanylyk_twitter] [medium][dmytrodanylyk_medium]  
+
+
 
 
 
@@ -159,3 +215,86 @@
 [square_okhttp]: https://github.com/square/okhttp
 [square_sqlbrite]: https://github.com/square/sqlbrite
 [square_picasso]: https://github.com/square/picasso
+
+[akexorcist_gde_android]: https://developers.google.com/experts/people/somkiat-khitwongwattana
+[akexorcist_google_plus]: https://plus.google.com/+AkeExorcist
+[akexorcist_twitter]: https://twitter.com/sleepingforless
+[akexorcist_blog]: http://www.akexorcist.com/
+
+[devunwired_gde_android]: https://developers.google.com/experts/people/dave-smith
+[devunwired_github]: https://github.com/devunwired
+[devunwired_blog]: http://wiresareobsolete.com/
+[devunwired_google_plus]: https://plus.google.com/+DaveSmithDev
+[devunwired_twitter]: https://twitter.com/devunwired
+[devunwired_github_blog]: http://milehighandroid.com/
+[coordinated_effort]: https://github.com/devunwired/coordinated-effort
+[recyclerview_playground]: https://github.com/devunwired/recyclerview-playground
+[custom_touch_examples]: https://github.com/devunwired/custom-touch-examples
+[custom_view_examples]: https://github.com/devunwired/custom-view-examples
+
+[donnfelker_gde_android]: https://developers.google.com/experts/people/donn-felker
+[donnfelker_blog]: http://www.donnfelker.com/
+[donnfelker_github]: https://github.com/donnfelker
+[donnfelker_google_plus]: https://plus.google.com/+DonnFelker
+[donnfelker_twitter]: https://twitter.com/donnfelker
+[Android_Application_Development_Dummies_Michael]: https://www.amazon.com/Android-Application-Development-Dummies-Michael/dp/1118387104
+[Android_Tablet_Application_Development_Dummies]: https://www.amazon.com/Android-Tablet-Application-Development-Dummies/dp/1118096231
+[Android_Developer_Tools_Essentials_Zipalign]: https://www.amazon.com/Android-Developer-Tools-Essentials-Zipalign/dp/1449328210
+[caster_io]: https://caster.io/
+[android_bootstrap]: http://www.androidbootstrap.com/
+[fragmentedpodcast]: http://fragmentedpodcast.com/
+
+[MarkAllison_gde_android]: https://developers.google.com/experts/people/mark-allison
+[MarkAllison_github]: https://github.com/StylingAndroid
+[MarkAllison_google_plus]: https://plus.google.com/+MarkAllison
+[MarkAllison_twitter]: https://twitter.com/MarkIAllison
+[StylingAndroid]: https://blog.stylingandroid.com/
+
+[pbreault_gde_android]: https://developers.google.com/experts/people/philippe-breault
+[pbreault_google_plus]: https://plus.google.com/+PhilippeBreault
+[pbreault_twitter]: https://twitter.com/pbreault
+[pbreault_blog]: http://www.developerphil.com/
+[pbreault_github]: https://github.com/pbreault
+[adb_idea]: https://github.com/pbreault/adb-idea
+[Android_Studio_Tips_by_Philippe_Breault]: https://github.com/pavlospt/Android-Studio-Tips-by-Philippe-Breault
+
+[nekdenis_gde_android]: https://developers.google.com/experts/people/denis-neklyudov
+[nekdenis_google_plus]: https://plus.google.com/+%D0%94%D0%B5%D0%BD%D0%B8%D1%81%D0%9D%D0%B5%D0%BA
+[nekdenis_twitter]: https://twitter.com/nekdenis
+[apptractor]: http://apptractor.ru/
+
+[mustafa01ali_gde_android]: https://developers.google.com/experts/people/mustafa-ali
+[mustafa01ali_google_plus]: https://plus.google.com/+MustafaAli
+[mustafa01ali_medium]: https://medium.com/@mustafa01ali
+[mustafa01ali_github]: https://github.com/mustafa01ali
+
+[Aenterhy_gde_android]: https://developers.google.com/experts/people/roman-herasymenko
+[Aenterhy_google_plus]: https://plus.google.com/+RomanGerasimenko
+[Aenterhy_youtube]: https://www.youtube.com/user/Aenterhy
+[Aenterhy_twitter]: https://twitter.com/Aenterhy
+[Aenterhy_github]: https://github.com/Aenterhy
+[FlipViewPager]: https://github.com/Yalantis/FlipViewPager.Draco
+
+[villar_gde_android]: https://developers.google.com/experts/people/i-aki-villar
+[villar_google_plus]: https://plus.google.com/+I%C3%B1akiVillar
+[villar_github]: https://github.com/cdsap
+[villar_twitter]: https://twitter.com/inyaki_mwc
+[Android_Talks_2015_2016]: https://docs.google.com/spreadsheets/d/1e81FPcfaFukK-EvRaQb3l9ZE9IqUWaueiujZOT6lt5g/edit#gid=0
+
+[yenerm_gde_android]: https://developers.google.com/experts/people/murat-yener
+[yenerm_github]: https://github.com/yenerm
+[yenerm_google_plus]: https://plus.google.com/+MuratYener
+[yenerm_blog]: http://www.devchronicles.com/
+[yenerm_twitter]: https://twitter.com/yenerm
+
+[dmytrodanylyk_gde_android]: https://developers.google.com/experts/people/dmytro-danylyk
+[dmytrodanylyk_google_plus]: https://plus.google.com/+DmytroDanylyk
+[dmytrodanylyk_medium]: https://medium.com/@dmytrodanylyk
+[dmytrodanylyk_twitter]: https://twitter.com/dmytrodanylyk
+[dmytrodanylyk_github]: https://github.com/dmytrodanylyk
+[dmytrodanylyk_blog]: http://www.dmytrodanylyk.com/
+[shadow_layout]: https://github.com/dmytrodanylyk/shadow-layout
+[android_morphing_button]: https://github.com/dmytrodanylyk/android-morphing-button
+[android_process_button]: https://github.com/dmytrodanylyk/android-process-button
+[circular_progress_button]: https://github.com/dmytrodanylyk/circular-progress-button
+[folding_plugin]: https://github.com/dmytrodanylyk/folding-plugin
