@@ -40,7 +40,7 @@
 
 **Matteo Bonifazi**  
 - [GDE: Android][MatteoBonifazi_gde_android]  
-- [google_plus][https://plus.google.com/+MatteoBonifazi] [twitter][MatteoBonifazi_twitter]  
+- [google+][MatteoBonifazi_google_plus] [twitter][MatteoBonifazi_twitter]  
 
 **Cesar Valiente**
 - [GDE: Android][CesarValiente_gde_android]  
@@ -70,7 +70,7 @@
 **Dave Smith**  
 - [GDE: Android][devunwired_gde_android]  
 - totorials: [coordinated-effort][coordinated_effort] [recyclerview-playground][recyclerview_playground] [custom-touch-examples][custom_touch_examples] [custom-view-examples][custom_view_examples]  
-- [blog][devunwired_blog] [github][devunwired_github] [google_plus][devunwired_google_plus] [twitter][devunwired_twitter] [github_blog][devunwired_github_blog]  
+- [blog][devunwired_blog] [github][devunwired_github] [google+][devunwired_google_plus] [twitter][devunwired_twitter] [github_blog][devunwired_github_blog]  
 
 **Donn Felker**  
 - [GDE: Android][donnfelker_gde_android]  
@@ -117,6 +117,33 @@
 - idea plugins: [folding-plugin][folding_plugin]  
 - libraries: [shadow-layout][shadow_layout] [android-morphing-button][android_morphing_button] [android-process-button][android_process_button] [circular-progress-button][circular_progress_button]  
 - [github][dmytrodanylyk_github] [blog][dmytrodanylyk_blog] [google+][dmytrodanylyk_google_plus] [twitter][dmytrodanylyk_twitter] [medium][dmytrodanylyk_medium]  
+
+**Tyler Smith**  
+- [GDE: Android][tsmith_gde_android]  
+- [google+][tsmith_google_plus] [blog][tsmith_blog] [twitter][tsmith_twitter] [speakerdeck][tsmith_speakerdeck]  
+
+**Anup Cowkur**  
+- [GDE: Android][anupcowkur_gde_android]  
+- [google+][anupcowkur_google_plus] [twitter][anupcowkur_twitter] [github][anupcowkur_github] [blog][anupcowkur_blog]  
+
+**Annyce Davis**  
+- [GDE: Android][adavis_gde_android]  
+- author: [Developing High Quality Android Applications - Training DVD][Developing_High_Quality_Android_Applications]  
+- [google+][adavis_google_plus] [twitter][adavis_twitter] [blog][adavis_blog] [github][adavis_github] [caster][adavis_caster]  
+
+**Michael Evans**  
+- [GDE: Android][MichaelEvans_gde_android]  
+- libraries: [ColorArt][ColorArt]  
+- [github][MichaelEvans_github] [blog][MichaelEvans_blog] [google+][MichaelEvans_google_plus] [twitter]  [MichaelEvans_twitter]  
+
+**Huyen Tue Dao**  
+- [GDE: Android][queencodemonkey_gde_android]  
+- [github][queencodemonkey_github] [google+][queencodemonkey_google_plus] [blog][queencodemonkey_blog] [caster][queencodemonkey_caster] [speakerdeck][queencodemonkey_speakerdeck] [twitter][queencodemonkey_twitter]  
+
+
+
+
+
 
 
 
@@ -298,3 +325,41 @@
 [android_process_button]: https://github.com/dmytrodanylyk/android-process-button
 [circular_progress_button]: https://github.com/dmytrodanylyk/circular-progress-button
 [folding_plugin]: https://github.com/dmytrodanylyk/folding-plugin
+
+[tsmith_gde_android]: https://developers.google.com/experts/people/tyler-smith
+[tsmith_google_plus]: https://plus.google.com/+TySmith
+[tsmith_blog]: http://tysmith.me/
+[tsmith_twitter]: https://twitter.com/tsmith
+[tsmith_speakerdeck]: https://speakerdeck.com/tysmith
+
+[anupcowkur_gde_android]: https://developers.google.com/experts/people/anup-cowkur
+[anupcowkur_google_plus]: https://plus.google.com/+AnupCowkur89
+[anupcowkur_twitter]: https://twitter.com/anupcowkur89
+[anupcowkur_github]: https://github.com/anupcowkur
+[anupcowkur_blog]: http://anupcowkur.com/
+
+[adavis_gde_android]: https://developers.google.com/experts/people/annyce-davis
+[adavis_google_plus]: https://plus.google.com/+AnnyceDavis
+[adavis_caster]: https://caster.io/instructors/annyce-davis/
+[adavis_twitter]: https://twitter.com/brwngrldev
+[adavis_github]: https://github.com/adavis
+[adavis_blog]: http://www.adavis.info/
+[Developing_High_Quality_Android_Applications]: https://www.amazon.com/Developing-High-Quality-Android-Applications/dp/B019HSV01I/ref=sr_1_cc_1
+
+[MichaelEvans_gde_android]: https://developers.google.com/experts/people/michael-evans
+[MichaelEvans_twitter]: https://twitter.com/m_evans10
+[MichaelEvans_github]: https://github.com/MichaelEvans
+[MichaelEvans_blog]: http://michaelevans.org/
+[MichaelEvans_google_plus]: https://plus.google.com/+MichaelEvans
+[ColorArt]: https://github.com/MichaelEvans/ColorArt
+
+[queencodemonkey_gde_android]: https://developers.google.com/experts/people/huyen-tue-dao
+[queencodemonkey_github]: https://github.com/queencodemonkey
+[queencodemonkey_google_plus]: https://plus.google.com/+HuyenTueDao
+[queencodemonkey_caster]: https://caster.io/instructors/huyen-tue-dao/
+[queencodemonkey_twitter]: https://twitter.com/queencodemonkey
+[queencodemonkey_blog]: http://www.randomlytyping.com/
+[queencodemonkey_speakerdeck]: https://speakerdeck.com/queencodemonkey
+
+
+
