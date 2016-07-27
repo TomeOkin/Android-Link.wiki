@@ -42,6 +42,30 @@
 - [GDE: Android][MatteoBonifazi_gde_android]  
 - [google_plus][https://plus.google.com/+MatteoBonifazi] [twitter][MatteoBonifazi_twitter]  
 
+**Cesar Valiente**
+- [GDE: Android][CesarValiente_gde_android]  
+- Wunderlist  
+- [github][CesarValiente_github] [google+][CesarValiente_google_plus] [speakerdeck][CesarValiente_speakerdeck] [blog][CesarValiente_blog]  
+
+**Sittiphol Phanvilai**  
+- [GDE: Android][nuuneoi_gde_android]  
+- [The Cheese Factory][inthecheesefactory]  
+- [blog][nuuneoi_blog] [github][nuuneoi_github] [google+][nuuneoi_google_plus]  
+
+**Andrew Kurniadi**  
+- [GDE: Android][akurni_gde_android]  
+- [github][akurni_github] [google+][akurni_google_plus]  
+
+**Jake Wharton**  
+- [GDE: Android][JakeWharton_gde_android]  
+- libraries: [ThreeTenABP][ThreeTenABP] [pidcat][pidcat] [timber][timber] [butterknife][butterknife] [RxBinding][RxBinding] [hugo][hugo] [DiskLruCache][DiskLruCache] [NineOldAndroids][NineOldAndroids] [ViewPagerIndicator][ViewPagerIndicator] [ActionBarSherlock][ActionBarSherlock] [scalpel][scalpel]  
+- apps: [u2020][u2020] [Telecine][Telecine]  
+- contributor: [square/retrofit][square_retrofit] [square/okhttp][square_okhttp] [square/sqlbrite][square_sqlbrite] [square/picasso][square_picasso] [ReactiveX/RxAndroid][ReactiveX_RxAndroid]  
+- [blog][JakeWharton_blog] [github][JakeWharton_github] [google+][JakeWharton_google_plus] [twitter][JakeWharton_twitter]   
+
+
+
+
 
 [kikoso_img]: https://avatars3.githubusercontent.com/u/903097?v=3&s=460
 [kikoso_github]: https://github.com/kikoso
@@ -95,3 +119,43 @@
 [MatteoBonifazi_gde_android]: https://developers.google.com/experts/people/matteo-bonifazi
 [MatteoBonifazi_google_plus]: https://plus.google.com/+MatteoBonifazi
 [MatteoBonifazi_twitter]: https://twitter.com/mbonifazi
+
+[CesarValiente_gde_android]: https://developers.google.com/experts/people/cesar-valiente
+[CesarValiente_github]: https://github.com/CesarValiente
+[CesarValiente_blog]: http://www.cesarvaliente.com/
+[CesarValiente_google_plus]: https://plus.google.com/+CesarValiente
+[CesarValiente_speakerdeck]: https://speakerdeck.com/cesarvaliente
+
+[nuuneoi_gde_android]: https://developers.google.com/experts/people/sittiphol-phanvilai
+[nuuneoi_github]: https://github.com/nuuneoi
+[nuuneoi_blog]: http://nuuneoi.com/
+[nuuneoi_google_plus]: https://plus.google.com/+nuuneoi
+[inthecheesefactory]: https://inthecheesefactory.com/blog
+
+[akurni_gde_android]: https://developers.google.com/experts/people/andrew-kurniadi
+[akurni_github]: https://github.com/akurni
+[akurni_google_plus]: https://plus.google.com/+AndrewKurniadi
+
+[JakeWharton_gde_android]: https://developers.google.com/experts/people/jake-wharton
+[JakeWharton_github]: https://github.com/JakeWharton
+[JakeWharton_google_plus]: https://plus.google.com/+JakeWharton
+[JakeWharton_blog]: http://jakewharton.com/
+[JakeWharton_twitter]: https://twitter.com/JakeWharton
+[u2020]: https://github.com/JakeWharton/u2020
+[ThreeTenABP]: https://github.com/JakeWharton/ThreeTenABP
+[pidcat]: https://github.com/JakeWharton/pidcat
+[timber]: https://github.com/JakeWharton/timber
+[butterknife]: https://github.com/JakeWharton/butterknife
+[RxBinding]: https://github.com/JakeWharton/RxBinding
+[hugo]: https://github.com/JakeWharton/hugo
+[Telecine]: https://github.com/JakeWharton/Telecine
+[DiskLruCache]: https://github.com/JakeWharton/DiskLruCache
+[NineOldAndroids]: https://github.com/JakeWharton/NineOldAndroids
+[ViewPagerIndicator]: https://github.com/JakeWharton/ViewPagerIndicator
+[ActionBarSherlock]: https://github.com/JakeWharton/ActionBarSherlock
+[scalpel]: https://github.com/JakeWharton/scalpel
+[ReactiveX_RxAndroid]: https://github.com/ReactiveX/RxAndroid
+[square_retrofit]: https://github.com/square/retrofit
+[square_okhttp]: https://github.com/square/okhttp
+[square_sqlbrite]: https://github.com/square/sqlbrite
+[square_picasso]: https://github.com/square/picasso
