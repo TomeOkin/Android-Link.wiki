@@ -207,10 +207,27 @@
 - [GDE: Android][parahall_gde_android]  
 - [github][parahall_github] [google+][parahall_google_plus] [twitter][parahall_twitter] [slideshare][parahall_slideshare]  
 
+**Israel Ferrer Camacho**  
+- [GDE: Android][rallat_gde_android]  
+- project: [EffectiveAndroid][EffectiveAndroid]  
+- [github][rallat_github] [blog][rallat_blog] [google+][rallat_google_plus] [twitter][rallat_twitter]  
+
+**Dario Mungoi**  
+- [GDE: Android][dariomungoi_gde_android]  
+- [github][dariomungoi_github] [blog][dariomungoi_blog] [google+][dariomungoi_google_plus] [twitter][dariomungoi_twitter]  
+ 
+**Paul Burke**  
+- libraries: [Android-ItemTouchHelper-Demo][Android_ItemTouchHelper_Demo]  
+- [blog][ipaulpro_blog] [medium][ipaulpro_medium] [google+][ipaulpro_google_plus] [twitter][ipaulpro_twitter] [github][ipaulpro_github]  
+
+**Chris Banes**  
+- project: [cheesesquare][cheesesquare] [philm][philm]  [gradle-mvn-push][gradle_mvn_push]  
+- libraries: [PhotoView][PhotoView] [Android-PullToRefresh][Android_PullToRefresh] [ActionBar_PullToRefresh] [ActionBar_PullToRefresh]  
+- [twitter][chrisbanes_twitter] [blog][chrisbanes_blog] [github][chrisbanes_github] [stackoverflow][chrisbanes_stackoverflow] [google+][chrisbanes_google_plus]  
 
 
-https://developers.google.com/experts/people/dario-mungoi  
-https://developers.google.com/experts/people/israel-ferrer-camacho.html  
+
+
 
 
 
@@ -526,3 +543,35 @@ https://developers.google.com/experts/people/israel-ferrer-camacho.html
 [parahall_twitter]: https://twitter.com/parahall
 [parahall_slideshare]: http://www.slideshare.net/yoni1984/presentations
 [parahall_google_plus]: https://plus.google.com/+YonatanLevin
+
+[rallat_gde_android]: https://developers.google.com/experts/people/israel-ferrer-camacho
+[rallat_github]: https://github.com/rallat
+[rallat_twitter]: https://twitter.com/rallat
+[rallat_blog]: http://blog.israelferrer.com/
+[rallat_google_plus]: https://plus.google.com/+IsraelFerrerCamacho
+[EffectiveAndroid]: https://github.com/rallat/EffectiveAndroid
+
+[dariomungoi_gde_android]: https://developers.google.com/experts/people/dario-mungoi
+[dariomungoi_twitter]: https://twitter.com/dariomungoi
+[dariomungoi_google_plus]: https://plus.google.com/+DarioMungoi
+[dariomungoi_blog]: https://dariomungoi.wordpress.com/
+[dariomungoi_github]: https://github.com/realdm
+
+[ipaulpro_blog]: http://paulburke.co/
+[ipaulpro_github]: https://github.com/iPaulPro
+[ipaulpro_google_plus]: https://plus.google.com/+PaulBurke
+[ipaulpro_medium]: https://medium.com/@ipaulpro
+[ipaulpro_twitter]: https://twitter.com/ipaulpro
+[Android_ItemTouchHelper_Demo]: https://github.com/iPaulPro/Android-ItemTouchHelper-Demo
+
+[chrisbanes_twitter]: https://twitter.com/chrisbanes
+[chrisbanes_blog]: http://chris.banes.me/
+[chrisbanes_github]: https://github.com/chrisbanes
+[chrisbanes_stackoverflow]: http://stackoverflow.com/users/474997/chris-banes
+[chrisbanes_google_plus]: https://plus.google.com/+ChrisBanes
+[PhotoView]: https://github.com/chrisbanes/PhotoView
+[cheesesquare]: https://github.com/chrisbanes/cheesesquare
+[Android_PullToRefresh]: https://github.com/chrisbanes/Android-PullToRefresh
+[gradle_mvn_push]: https://github.com/chrisbanes/gradle-mvn-push
+[philm]: https://github.com/chrisbanes/philm
+[ActionBar_PullToRefresh]: https://github.com/chrisbanes/ActionBar-PullToRefresh
