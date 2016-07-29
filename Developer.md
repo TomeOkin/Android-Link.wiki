@@ -1,15 +1,18 @@
 # Developer
 
+<img src="https://developers.google.com/experts/img/user/103250453274111396206.jpg" alt="Enrique López Mañas" width="128px" height="128px">  
 **Enrique López Mañas**
 - [GDE: Android][kikoso_gde_android]
-- libraries: [Swipeable Cards][Swipeable_Cards] [android stackblur][android_stackblur]  
-- books: [Android High Performance Programming][android_high_performance_programming]  
-- [github][kikoso_github] [google+][kikoso_google_plus] [blog][kikoso_blog]  
+- libraries: **[Swipeable Cards][Swipeable_Cards]** **[android stackblur][android_stackblur]**  
+- author: **[Android High Performance Programming][android_high_performance_programming]**  
+- [github][kikoso_github] [google+][kikoso_google_plus] [blog][kikoso_blog] [twitter][kikoso_twitter] **[medium][kikoso_medium]**  
 
+<img src="https://developers.google.com/experts/img/user/102463586939438589980.jpg" alt="Erik Hellman" width="128px" height="128px">  
 **Erik Hellman**  
 - [GDE: Android][ErikHellman_gde_android]  
+- author: [Android Programming: Pushing the Limits][Android_Programming_Pushing_Erik_Hellman]  
 - project: [advanced-android-course][advanced_android_course]  
-- [github][ErikHellman_github]  
+- [github][ErikHellman_github] [google+][ErikHellman_google_plus] [twitter][ErikHellman_twitter]  
 
 **Daniel Lew**  
 - [GDE: Android][dlew_gde_android]   
@@ -236,6 +239,8 @@
 [kikoso_github]: https://github.com/kikoso
 [kikoso_google_plus]: https://plus.google.com/+EnriqueL%C3%B3pezMa%C3%B1as
 [kikoso_blog]: http://www.lopez-manas.com/
+[kikoso_twitter]: https://twitter.com/eenriquelopez
+[kikoso_medium]: https://medium.com/@enriquelopezmanas
 [kikoso_gde_android]: https://developers.google.com/experts/people/enrique-l-pez-ma-as
 [Swipeable_Cards]: https://github.com/kikoso/Swipeable-Cards
 [android_stackblur]: https://github.com/kikoso/android-stackblur
@@ -243,7 +248,10 @@
 
 [ErikHellman_gde_android]: https://developers.google.com/experts/people/erik-hellman
 [ErikHellman_github]: https://github.com/ErikHellman
+[ErikHellman_google_plus]: https://plus.google.com/102463586939438589980
+[ErikHellman_twitter]: https://twitter.com/ErikHellman
 [advanced_android_course]: https://github.com/ErikHellman/advanced-android-course
+[Android_Programming_Pushing_Erik_Hellman]: https://www.amazon.com/Android-Programming-Pushing-Erik-Hellman/dp/1118717376
 
 [dlew_github]: https://github.com/dlew
 [dlew_google_plus]: https://plus.google.com/+DanielLew
