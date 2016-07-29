@@ -1,10 +1,10 @@
 # Developer
 
 <img src="https://developers.google.com/experts/img/user/103250453274111396206.jpg" alt="Enrique López Mañas" width="128px" height="128px">  
-**Enrique López Mañas**
-- [GDE: Android][kikoso_gde_android]
-- libraries: **[Swipeable Cards][Swipeable_Cards]** **[android stackblur][android_stackblur]**  
+**Enrique López Mañas**  
+- [GDE: Android][kikoso_gde_android]  
 - author: **[Android High Performance Programming][android_high_performance_programming]**  
+- libraries: **[Swipeable Cards][Swipeable_Cards]** **[android stackblur][android_stackblur]**  
 - [github][kikoso_github] [google+][kikoso_google_plus] [blog][kikoso_blog] [twitter][kikoso_twitter] **[medium][kikoso_medium]**  
 
 <img src="https://developers.google.com/experts/img/user/102463586939438589980.jpg" alt="Erik Hellman" width="128px" height="128px">  
@@ -15,9 +15,9 @@
 - [github][ErikHellman_github] [google+][ErikHellman_google_plus] [twitter][ErikHellman_twitter]  
 
 **Daniel Lew**  
-- [GDE: Android][dlew_gde_android]   
-- libraries: [joda-time-android][joda_time_android] 
-- [github][dlew_github] [google+][dlew_google_plus] [blog][dlew_blog] [twitter][dlew_twitter] 
+- [GDE: Android][dlew_gde_android]  
+- libraries: [joda-time-android][joda_time_android]  
+- [github][dlew_github] [google+][dlew_google_plus] [blog][dlew_blog] [twitter][dlew_twitter]  
 
 **Xavier Hallade**  
 - [GDE: Android][ph0b_gde_android]  
