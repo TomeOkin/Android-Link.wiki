@@ -75,7 +75,7 @@
 - libraries: [ThreeTenABP][ThreeTenABP] [pidcat][pidcat] [timber][timber] [butterknife][butterknife] [RxBinding][RxBinding] [hugo][hugo] [DiskLruCache][DiskLruCache] [NineOldAndroids][NineOldAndroids] [ViewPagerIndicator][ViewPagerIndicator] [ActionBarSherlock][ActionBarSherlock] [scalpel][scalpel]  
 - apps: [u2020][u2020] [Telecine][Telecine]  
 - contributor: [square/retrofit][square_retrofit] [square/okhttp][square_okhttp] [square/sqlbrite][square_sqlbrite] [square/picasso][square_picasso] [ReactiveX/RxAndroid][ReactiveX_RxAndroid]  
-- [blog][JakeWharton_blog] [github][JakeWharton_github] [google+][JakeWharton_google_plus] [twitter][JakeWharton_twitter]   
+- [blog][JakeWharton_blog] [github][JakeWharton_github] [google+][JakeWharton_google_plus] [twitter][JakeWharton_twitter] [parleys][JakeWharton_parleys]  
 
 <img src="https://developers.google.com/experts/img/user/114162000308411301557.jpg" alt="Somkiat Khitwongwattana" width="128px" height="128px">  
 **Somkiat Khitwongwattana**  
@@ -375,6 +375,7 @@
 [JakeWharton_google_plus]: https://plus.google.com/+JakeWharton
 [JakeWharton_blog]: http://jakewharton.com/
 [JakeWharton_twitter]: https://twitter.com/JakeWharton
+[JakeWharton_parleys]: https://www.parleys.com/author/jake-wharton
 [u2020]: https://github.com/JakeWharton/u2020
 [ThreeTenABP]: https://github.com/JakeWharton/ThreeTenABP
 [pidcat]: https://github.com/JakeWharton/pidcat
