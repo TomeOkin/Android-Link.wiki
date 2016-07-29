@@ -299,7 +299,7 @@
 [ErikHellman_medium]: https://medium.com/@erikhellman
 [advanced_android_course]: https://github.com/ErikHellman/advanced-android-course
 [Android_Programming_Pushing_Erik_Hellman]: https://www.amazon.com/Android-Programming-Pushing-Erik-Hellman/dp/1118717376
-[Expert_Android_Studio_by_Erik_Hellman][https://www.amazon.com/Expert-Android-Studio-Hellman-2016-05-05/dp/B01HCA3YSU/ref=sr_1_8]
+[Expert_Android_Studio_by_Erik_Hellman]: https://www.amazon.com/Expert-Android-Studio-Hellman-2016-05-05/dp/B01HCA3YSU/ref=sr_1_8
 
 [dlew_github]: https://github.com/dlew
 [dlew_google_plus]: https://plus.google.com/+DanielLew
