@@ -12,32 +12,38 @@
 - [GDE: Android][ErikHellman_gde_android]  
 - author: [Android Programming: Pushing the Limits][Android_Programming_Pushing_Erik_Hellman]  
 - project: [advanced-android-course][advanced_android_course]  
-- [github][ErikHellman_github] [google+][ErikHellman_google_plus] [twitter][ErikHellman_twitter]  
+- [github][ErikHellman_github] [google+][ErikHellman_google_plus] [twitter][ErikHellman_twitter] [medium][ErikHellman_medium]  
 
+<img src="https://developers.google.com/experts/img/user/108078989781026808271.jpg" alt="Daniel Lew" width="128px" height="128px">  
 **Daniel Lew**  
 - [GDE: Android][dlew_gde_android]  
 - libraries: [joda-time-android][joda_time_android]  
 - [github][dlew_github] [google+][dlew_google_plus] [blog][dlew_blog] [twitter][dlew_twitter]  
 
+<img src="https://developers.google.com/experts/img/user/106834066322753191683.png" alt="Xavier Hallade" width="128px" height="128px">  
 **Xavier Hallade**  
 - [GDE: Android][ph0b_gde_android]  
-- [github][ph0b_github] [blog][ph0b_blog]
+- [github][ph0b_github] [blog][ph0b_blog] [google+][ph0b_google_plus] [twitter][ph0b_twitter]  
 
+<img src="https://developers.google.com/experts/img/user/105209480109514753422.png" alt="Wiebe Elsinga" width="128px" height="128px">  
 **Wiebe Elsinga**  
 - [GDE: Android][wiebe_elsinga_gde_android]  
-- [google+][wiebe_elsinga_google_plus] [blog][wiebe_elsinga_blog] [twitter][wiebe_elsinga_twitter]  
+- [google+][wiebe_elsinga_google_plus] [blog][wiebe_elsinga_blog] [twitter][wiebe_elsinga_twitter] [medium][wiebe_elsinga_medium]  
 - Google Developer Group Dutch Android User Group: [meetup][DutchAUG_meetup] [google+][DutchAUG_google_plus]
 
+<img src="https://developers.google.com/experts/img/user/102164807080986038267.jpg" alt="Hugo Visser" width="128px" height="128px">  
 **Hugo Visser**  
 - [GDE: Android][hvisser_gde_android]  
-- [blog][hvisser_blog] [google+][hvisser_google_plus] [github][hvisser_github]  
+- [blog][hvisser_blog] [google+][hvisser_google_plus] [github][hvisser_github] [twitter][hvisser_twitter]  
 
+<img src="https://developers.google.com/experts/img/user/110192075961104342312.jpg" alt="Said Tahsin Dane" width="128px" height="128px">  
 **Said Tahsin Dane**  
 - [GDE: Android][tasomaniac_gde_android]  
-- [blog][tasomaniac_blog] [google+][tasomaniac_google_plus] [github][tasomaniac_github] [medium][tasomaniac_medium]  
+- [blog][tasomaniac_blog] [google+][tasomaniac_google_plus] [github][tasomaniac_github] [medium][tasomaniac_medium] [twitter][tasomaniac_twitter]  
 
+<img src="https://developers.google.com/experts/img/user/109030639285673509944.jpg" alt="Sebastiano Gottardo" width="128px" height="128px">  
 **Sebastiano Gottardo**  
-- [GDE: Android][dextorer_google_plus]  
+- [GDE: Android][dextorer_gde_android]  
 - [google+][dextorer_google_plus] [speakerdeck][dextorer_speakerdeck] [github][dextorer_github] [medium][dextorer_medium]  
 - idea plugins: [Android Methods Count][Android_Methods_Count]  
 
@@ -250,6 +256,7 @@
 [ErikHellman_github]: https://github.com/ErikHellman
 [ErikHellman_google_plus]: https://plus.google.com/102463586939438589980
 [ErikHellman_twitter]: https://twitter.com/ErikHellman
+[ErikHellman_medium]: https://medium.com/@erikhellman
 [advanced_android_course]: https://github.com/ErikHellman/advanced-android-course
 [Android_Programming_Pushing_Erik_Hellman]: https://www.amazon.com/Android-Programming-Pushing-Erik-Hellman/dp/1118717376
 
@@ -263,11 +270,14 @@
 [ph0b_gde_android]: https://developers.google.com/experts/people/xavier-hallade
 [ph0b_github]: https://github.com/ph0b
 [ph0b_blog]: http://ph0b.com/
+[ph0b_google_plus]: https://plus.google.com/+XavierHallade
+[ph0b_twitter]: https://twitter.com/ph0b
 
 [wiebe_elsinga_gde_android]: https://developers.google.com/experts/people/wiebe-elsinga
 [wiebe_elsinga_google_plus]: https://plus.google.com/+WiebeElsinga
 [wiebe_elsinga_blog]: http://wiebe-elsinga.com/blog/
 [wiebe_elsinga_twitter]: https://twitter.com/welsinga
+[wiebe_elsinga_medium]: https://medium.com/@w.elsinga
 [DutchAUG_meetup]: http://www.meetup.com/dutch-aug/?https=off#upcoming
 [DutchAUG_google_plus]: https://plus.google.com/113182948271879290904
 
@@ -275,12 +285,14 @@
 [hvisser_github]: https://github.com/hvisser
 [hvisser_blog]: http://code.neenbedankt.com/
 [hvisser_google_plus]: https://plus.google.com/+HugoVisser
+[hvisser_twitter]: https://twitter.com/botteaap
 
 [tasomaniac_gde_android]: https://developers.google.com/experts/people/said-tahsin-dane
 [tasomaniac_github]: https://github.com/tasomaniac
 [tasomaniac_blog]: http://www.tasomaniac.com/
 [tasomaniac_google_plus]: https://plus.google.com/+SaidTahsinDane
 [tasomaniac_medium]: https://medium.com/@tasomaniac
+[tasomaniac_twitter]: https://twitter.com/tasomaniac
 
 [dextorer_gde_android]: https://developers.google.com/experts/people/sebastiano-gottardo
 [dextorer_google_plus]: https://plus.google.com/+SebastianoGottardo
