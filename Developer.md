@@ -34,7 +34,8 @@
 <img src="https://developers.google.com/experts/img/user/102164807080986038267.jpg" alt="Hugo Visser" width="128px" height="128px">  
 **Hugo Visser**  
 - [GDE: Android][hvisser_gde_android]  
-- [blog][hvisser_blog] [old blog][hvisser_old_blog] [google+][hvisser_google_plus] [github][hvisser_github] [twitter][hvisser_twitter]  
+- [com.neenbedankt.android-apt][android_apt]  
+- [blog][hvisser_blog] [old blog][hvisser_old_blog] [google+][hvisser_google_plus] [bitbucket][hvisser_bitbucket] [github][hvisser_github] [twitter][hvisser_twitter]  
 
 <img src="https://developers.google.com/experts/img/user/110192075961104342312.jpg" alt="Said Tahsin Dane" width="128px" height="128px">  
 **Said Tahsin Dane**  
@@ -324,10 +325,12 @@
 
 [hvisser_gde_android]: https://developers.google.com/experts/people/hugo-visser
 [hvisser_github]: https://github.com/hvisser
+[hvisser_bitbucket]: https://bitbucket.org/hvisser/
 [hvisser_blog]: http://www.littlerobots.nl/
 [hvisser_old_blog]: http://code.neenbedankt.com/
 [hvisser_google_plus]: https://plus.google.com/+HugoVisser
 [hvisser_twitter]: https://twitter.com/botteaap
+[android_apt]: https://bitbucket.org/hvisser/android-apt
 
 [tasomaniac_gde_android]: https://developers.google.com/experts/people/said-tahsin-dane
 [tasomaniac_github]: https://github.com/tasomaniac
