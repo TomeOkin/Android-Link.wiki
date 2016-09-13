@@ -87,7 +87,7 @@
 **Dave Smith**  
 - [GDE: Android][devunwired_gde_android]  
 - tutorials: [coordinated-effort][coordinated_effort] [recyclerview-playground][recyclerview_playground] [custom-touch-examples][custom_touch_examples] [custom-view-examples][custom_view_examples]  
-- [blog][devunwired_blog] [github][devunwired_github] [google+][devunwired_google_plus] [twitter][devunwired_twitter] [github_blog][devunwired_github_blog] [medium][devunwired_medium]  
+- [blog][devunwired_blog] [github][devunwired_github] [google+][devunwired_google_plus] [twitter][devunwired_twitter] [github_blog][devunwired_github_blog] [medium][devunwired_medium] [newcircle][devunwired_newcircle]  
 
 <img src="https://developers.google.com/experts/img/user/114746422988923214718.jpg" alt="Donn Felker" width="128px" height="128px">  
 **Donn Felker**  
@@ -410,6 +410,7 @@
 [devunwired_twitter]: https://twitter.com/devunwired
 [devunwired_github_blog]: http://milehighandroid.com/
 [devunwired_medium]: https://medium.com/@devunwired
+[devunwired_newcircle]: https://newcircle.com/s/author/20690/dave-smith
 [coordinated_effort]: https://github.com/devunwired/coordinated-effort
 [recyclerview_playground]: https://github.com/devunwired/recyclerview-playground
 [custom_touch_examples]: https://github.com/devunwired/custom-touch-examples
