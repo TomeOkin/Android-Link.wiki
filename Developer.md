@@ -208,7 +208,7 @@
 - [GDE: Android][lisawray_gde_android]  
 - libraries: [passwordview][passwordview]  
 - totorial: [fontbinding][fontbinding]  
-- [github][lisawray_github] [blog][lisawray_blog] [twitter][lisawray_twitter] [google+][lisawray_google_plus]  
+- [github][lisawray_github] [blog][lisawray_blog] [twitter][lisawray_twitter] [google+][lisawray_google_plus] [speakerdeck][lisawray_speakerdeck]  
 
 <img src="https://developers.google.com/experts/img/user/114663590489584785944.jpg" alt="Orhan Obut" width="128px" height="128px">  
 **Orhan Obut**  
@@ -574,6 +574,7 @@
 [lisawray_blog]: http://www.xwray.com/
 [lisawray_twitter]: https://twitter.com/lisawrayz
 [lisawray_google_plus]: https://plus.google.com/+LisaWrayZeitouni
+[lisawray_speakerdeck]: https://speakerdeck.com/lisawray
 [fontbinding]: https://github.com/lisawray/fontbinding
 [passwordview]: https://github.com/lisawray/passwordview
 
