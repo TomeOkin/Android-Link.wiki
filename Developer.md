@@ -1,76 +1,102 @@
 # Developer
 
-<img src="https://developers.google.com/experts/img/user/103250453274111396206.jpg" alt="Enrique López Mañas" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/103250453274111396206.jpg"
+alt="Enrique López Mañas" width="128px" height="128px">   
 **Enrique López Mañas**  
 - [GDE: Android][kikoso_gde_android]  
 - author: [Android High Performance Programming][android_high_performance_programming]  
 - libraries: [Swipeable Cards][Swipeable_Cards] [android stackblur][android_stackblur]  
 - [github][kikoso_github] [google+][kikoso_google_plus] [blog][kikoso_blog] [twitter][kikoso_twitter] [medium][kikoso_medium]  
 
-<img src="https://developers.google.com/experts/img/user/102463586939438589980.jpg" alt="Erik Hellman" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/102463586939438589980.jpg"
+alt="Erik Hellman" width="128px" height="128px">  
 **Erik Hellman**  
 - [GDE: Android][ErikHellman_gde_android]  
 - author: [Android Programming: Pushing the Limits][Android_Programming_Pushing_Erik_Hellman] [Expert Android Studio by Erik Hellman][Expert_Android_Studio_by_Erik_Hellman]  
 - project: [advanced-android-course][advanced_android_course]  
 - [github][ErikHellman_github] [google+][ErikHellman_google_plus] [twitter][ErikHellman_twitter] [medium][ErikHellman_medium]  
 
-<img src="https://developers.google.com/experts/img/user/108078989781026808271.jpg" alt="Daniel Lew" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/108078989781026808271.jpg"
+alt="Daniel Lew" width="128px" height="128px">  
 **Daniel Lew**  
 - [GDE: Android][dlew_gde_android]  
 - libraries: [joda-time-android][joda_time_android]  
 - [github][dlew_github] [google+][dlew_google_plus] [blog][dlew_blog] [twitter][dlew_twitter]  
 
-<img src="https://developers.google.com/experts/img/user/106834066322753191683.png" alt="Xavier Hallade" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/106834066322753191683.png"
+alt="Xavier Hallade" width="128px" height="128px">  
 **Xavier Hallade**  
 - [GDE: Android][ph0b_gde_android]  
 - [github][ph0b_github] [blog][ph0b_blog] [google+][ph0b_google_plus] [twitter][ph0b_twitter]  
 
-<img src="https://developers.google.com/experts/img/user/105209480109514753422.png" alt="Wiebe Elsinga" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/105209480109514753422.png"
+alt="Wiebe Elsinga" width="128px" height="128px">  
 **Wiebe Elsinga**  
 - [GDE: Android][wiebe_elsinga_gde_android]  
 - [google+][wiebe_elsinga_google_plus] [blog][wiebe_elsinga_blog] [twitter][wiebe_elsinga_twitter] [medium][wiebe_elsinga_medium]  
 - Google Developer Group Dutch Android User Group: [meetup][DutchAUG_meetup] [google+][DutchAUG_google_plus]
 
-<img src="https://developers.google.com/experts/img/user/102164807080986038267.jpg" alt="Hugo Visser" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/102164807080986038267.jpg"
+alt="Hugo Visser" width="128px" height="128px">  
 **Hugo Visser**  
 - [GDE: Android][hvisser_gde_android]  
 - [com.neenbedankt.android-apt][android_apt]  
 - [blog][hvisser_blog] [old blog][hvisser_old_blog] [google+][hvisser_google_plus] [bitbucket][hvisser_bitbucket] [github][hvisser_github] [twitter][hvisser_twitter]  
 
-<img src="https://developers.google.com/experts/img/user/110192075961104342312.jpg" alt="Said Tahsin Dane" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/110192075961104342312.jpg"
+alt="Said Tahsin Dane" width="128px" height="128px">  
 **Said Tahsin Dane**  
 - [GDE: Android][tasomaniac_gde_android]  
 - [blog][tasomaniac_blog] [google+][tasomaniac_google_plus] [github][tasomaniac_github] [medium][tasomaniac_medium] [twitter][tasomaniac_twitter]  
 
-<img src="https://developers.google.com/experts/img/user/109030639285673509944.jpg" alt="Sebastiano Gottardo" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/109030639285673509944.jpg"
+alt="Sebastiano Gottardo" width="128px" height="128px">  
 **Sebastiano Gottardo**  
 - [GDE: Android][dextorer_gde_android]  
 - [google+][dextorer_google_plus] [speakerdeck][dextorer_speakerdeck] [github][dextorer_github] [medium][dextorer_medium] [twitter][dextorer_twitter] [about.me][dextorer_about_me]  
 - idea plugins: [Android Methods Count][Android_Methods_Count]  
 
-<img src="https://developers.google.com/experts/img/user/115909790985523559872.jpg" alt="Matteo Bonifazi" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/115909790985523559872.jpg"
+alt="Matteo Bonifazi" width="128px" height="128px">  
 **Matteo Bonifazi**  
 - [GDE: Android][MatteoBonifazi_gde_android]  
 - [google+][MatteoBonifazi_google_plus] [twitter][MatteoBonifazi_twitter] [medium][MatteoBonifazi_medium]  
 
-<img src="https://developers.google.com/experts/img/user/118025127746937168305.jpg" alt="Cesar Valiente" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/118025127746937168305.jpg"
+alt="Cesar Valiente" width="128px" height="128px">  
 **Cesar Valiente**  
 - [GDE: Android][CesarValiente_gde_android]  
 - Wunderlist  
 - [github][CesarValiente_github] [google+][CesarValiente_google_plus] [speakerdeck][CesarValiente_speakerdeck] [blog][CesarValiente_blog] [twitter][CesarValiente_twitter] [medium][CesarValiente_medium]  
 
-<img src="https://developers.google.com/experts/img/user/104151953459259878608.jpg" alt="Sittiphol Phanvilai" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/104151953459259878608.jpg"
+alt="Sittiphol Phanvilai" width="128px" height="128px">  
 **Sittiphol Phanvilai**  
 - [GDE: Android][nuuneoi_gde_android]  
 - [The Cheese Factory][inthecheesefactory]  
 - [blog][nuuneoi_blog] [github][nuuneoi_github] [google+][nuuneoi_google_plus] [twitter][nuuneoi_twitter] [medium][nuuneoi_medium]  
 
-<img src="https://developers.google.com/experts/img/user/111305918445182252442.jpg" alt="Andrew Kurniadi" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/111305918445182252442.jpg"
+alt="Andrew Kurniadi" width="128px" height="128px">  
 **Andrew Kurniadi**  
 - [GDE: Android][akurni_gde_android]  
 - [github][akurni_github] [google+][akurni_google_plus]  
 
-<img src="https://developers.google.com/experts/img/user/108284392618554783657.jpg" alt="Jake Wharton" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/108284392618554783657.jpg"
+alt="Jake Wharton" width="128px" height="128px">  
 **Jake Wharton**  
 - [GDE: Android][JakeWharton_gde_android]  
 - libraries: [ThreeTenABP][ThreeTenABP] [pidcat][pidcat] [timber][timber] [butterknife][butterknife] [RxBinding][RxBinding] [hugo][hugo] [DiskLruCache][DiskLruCache] [NineOldAndroids][NineOldAndroids] [ViewPagerIndicator][ViewPagerIndicator] [ActionBarSherlock][ActionBarSherlock] [scalpel][scalpel]  
@@ -78,198 +104,266 @@
 - contributor: [square/retrofit][square_retrofit] [square/okhttp][square_okhttp] [square/sqlbrite][square_sqlbrite] [square/picasso][square_picasso] [ReactiveX/RxAndroid][ReactiveX_RxAndroid]  
 - [blog][JakeWharton_blog] [github][JakeWharton_github] [google+][JakeWharton_google_plus] [twitter][JakeWharton_twitter] [parleys][JakeWharton_parleys]  
 
-<img src="https://developers.google.com/experts/img/user/114162000308411301557.jpg" alt="Somkiat Khitwongwattana" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/114162000308411301557.jpg"
+alt="Somkiat Khitwongwattana" width="128px" height="128px">  
 **Somkiat Khitwongwattana**  
 - [GDE: Android][akexorcist_gde_android]  
 - [twitter][akexorcist_twitter] [google+][akexorcist_google_plus] [blog][akexorcist_blog]  
 
-<img src="https://developers.google.com/experts/img/user/115236917399025801624.jpg" alt="Dave Smith" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/115236917399025801624.jpg"
+alt="Dave Smith" width="128px" height="128px">  
 **Dave Smith**  
 - [GDE: Android][devunwired_gde_android]  
 - tutorials: [coordinated-effort][coordinated_effort] [recyclerview-playground][recyclerview_playground] [custom-touch-examples][custom_touch_examples] [custom-view-examples][custom_view_examples]  
 - [blog][devunwired_blog] [github][devunwired_github] [google+][devunwired_google_plus] [twitter][devunwired_twitter] [github_blog][devunwired_github_blog] [medium][devunwired_medium] [newcircle][devunwired_newcircle]  
 
-<img src="https://developers.google.com/experts/img/user/114746422988923214718.jpg" alt="Donn Felker" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/114746422988923214718.jpg"
+alt="Donn Felker" width="128px" height="128px">  
 **Donn Felker**  
 - [GDE: Android][donnfelker_gde_android]  
 - [fragmentedpodcast][fragmentedpodcast] [android-bootstrap][android_bootstrap] [caster.io][caster_io] [caster github][caster_io_github]  
 - author: [Android Application Development For Dummies][Android_Application_Development_Dummies_Michael] [Android Tablet Application Development For Dummies][Android_Tablet_Application_Development_Dummies] [Android Developer Tools Essentials][Android_Developer_Tools_Essentials_Zipalign]  
 - [blog][donnfelker_blog] [github][donnfelker_github] [google+][donnfelker_google_plus] [twitter][donnfelker_twitter] [medium][donnfelker_medium]  
 
-<img src="https://developers.google.com/experts/img/user/107442487364792461242.jpg" alt="Mark Allison" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/107442487364792461242.jpg"
+alt="Mark Allison" width="128px" height="128px">  
 **Mark Allison**  
 - [GDE: Android][MarkAllison_gde_android]  
 - [StylingAndroid][StylingAndroid]  
 - [google+][MarkAllison_google_plus] [twitter][MarkAllison_twitter] [github][MarkAllison_github] [medium][MarkAllison_medium]  
 
-<img src="https://developers.google.com/experts/img/user/112494309429857640112.jpg" alt="Philippe Breault" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/112494309429857640112.jpg"
+alt="Philippe Breault" width="128px" height="128px">  
 **Philippe Breault**  
 - [GDE: Android][pbreault_gde_android]  
 - [adb-idea][adb_idea] [pavlospt/Android-Studio-Tips-by-Philippe-Breault][Android_Studio_Tips_by_Philippe_Breault]  
 - [github][pbreault_github] [blog][pbreault_blog] [google+][pbreault_google_plus] [twitter][pbreault_twitter]  
 
-<img src="https://developers.google.com/experts/img/user/103425568108003579925.png" alt="Denis Neklyudov" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/103425568108003579925.png"
+alt="Denis Neklyudov" width="128px" height="128px">  
 **Denis Neklyudov**  
 - [GDE: Android][nekdenis_gde_android]  
 - [apptractor][apptractor]  
 - [google+][nekdenis_google_plus] [twitter][nekdenis_twitter] [github][nekdenis_medium]  
 
-<img src="https://developers.google.com/experts/img/user/101274585408468439286.jpg" alt="Mustafa Ali" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/101274585408468439286.jpg"
+alt="Mustafa Ali" width="128px" height="128px">  
 **Mustafa Ali**  
 - [GDE: Android][mustafa01ali_gde_android]  
 - [medium][mustafa01ali_medium] [google+][mustafa01ali_google_plus] [github][mustafa01ali_github]  
 
-<img src="https://developers.google.com/experts/img/user/110552764936121820348.jpg" alt="Roman Herasymenko" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/110552764936121820348.jpg"
+alt="Roman Herasymenko" width="128px" height="128px">  
 **Roman Herasymenko**  
 - [GDE: Android][Aenterhy_gde_android]  
 - [Yalantis/FlipViewPager.Draco][FlipViewPager]  
 - [google+][Aenterhy_google_plus] [twitter][Aenterhy_twitter] [youtube][Aenterhy_youtube] [github][Aenterhy_github]  
 
-<img src="https://developers.google.com/experts/img/user/109319270260143375928.jpg" alt="Iñaki Villar" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/109319270260143375928.jpg"
+alt="Iñaki Villar" width="128px" height="128px">  
 **Iñaki Villar**  
 - [GDE: Android][villar_gde_android]  
 - [Android Talks 2015/2016][Android_Talks_2015_2016]  
 - [github][villar_github] [google+][villar_google_plus] [twitter][villar_twitter] [medium][villar_medium]  
 
-<img src="https://developers.google.com/experts/img/user/114028338330916709688.png" alt="Murat Yener" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/114028338330916709688.png"
+alt="Murat Yener" width="128px" height="128px">  
 **Murat Yener**  
 - [GDE: Android][yenerm_gde_android]  
 - author: [Expert Android Studio][Expert_Android_Studio]  
 - [github][yenerm_github] [google+][yenerm_google_plus] [twitter][yenerm_twitter] [blog][yenerm_blog] [medium][yenerm_medium]  
 
-<img src="https://developers.google.com/experts/img/user/114504530412269589324.png" alt="Dmytro Danylyk" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/114504530412269589324.png"
+alt="Dmytro Danylyk" width="128px" height="128px">  
 **Dmytro Danylyk**  
 - [GDE: Android][dmytrodanylyk_gde_android]  
 - idea plugins: [folding-plugin][folding_plugin]  
 - libraries: [shadow-layout][shadow_layout] [android-morphing-button][android_morphing_button] [android-process-button][android_process_button] [circular-progress-button][circular_progress_button]  
 - [github][dmytrodanylyk_github] [blog][dmytrodanylyk_blog] [google+][dmytrodanylyk_google_plus] [twitter][dmytrodanylyk_twitter] [medium][dmytrodanylyk_medium]  
 
-<img src="https://developers.google.com/experts/img/user/109963283239374698932.jpg" alt="Tyler Smith" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/109963283239374698932.jpg"
+alt="Tyler Smith" width="128px" height="128px">  
 **Tyler Smith**  
 - [GDE: Android][tsmith_gde_android]  
 - [google+][tsmith_google_plus] [blog][tsmith_blog] [twitter][tsmith_twitter] [speakerdeck][tsmith_speakerdeck]  
 
-<img src="https://developers.google.com/experts/img/user/100158480038703684004.jpg" alt="Anup Cowkur" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/100158480038703684004.jpg"
+alt="Anup Cowkur" width="128px" height="128px">  
 **Anup Cowkur**  
 - [GDE: Android][anupcowkur_gde_android]  
 - [google+][anupcowkur_google_plus] [twitter][anupcowkur_twitter] [github][anupcowkur_github] [blog][anupcowkur_blog]  
 
-<img src="https://developers.google.com/experts/img/user/116338985122074429717.jpg" alt="Annyce Davis" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/116338985122074429717.jpg"
+alt="Annyce Davis" width="128px" height="128px">  
 **Annyce Davis**  
 - [GDE: Android][adavis_gde_android]  
 - author: [Developing High Quality Android Applications - Training DVD][Developing_High_Quality_Android_Applications]  
 - [google+][adavis_google_plus] [twitter][adavis_twitter] [blog][adavis_blog] [github][adavis_github] [caster][adavis_caster] [medium][adavis_medium]  
 
-<img src="https://developers.google.com/experts/img/user/114052868601022948953.jpg" alt="Michael Evans" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/114052868601022948953.jpg"
+alt="Michael Evans" width="128px" height="128px">  
 **Michael Evans**  
 - [GDE: Android][MichaelEvans_gde_android]  
 - libraries: [ColorArt][ColorArt]  
 - [github][MichaelEvans_github] [blog][MichaelEvans_blog] [google+][MichaelEvans_google_plus] [twitter]  [MichaelEvans_twitter]  
 
-<img src="https://developers.google.com/experts/img/user/102581039328114075159.jpg" alt="Huyen Tue Dao" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/102581039328114075159.jpg"
+alt="Huyen Tue Dao" width="128px" height="128px">  
 **Huyen Tue Dao**  
 - [GDE: Android][queencodemonkey_gde_android]  
 - [github][queencodemonkey_github] [google+][queencodemonkey_google_plus] [blog][queencodemonkey_blog] [caster][queencodemonkey_caster] [speakerdeck][queencodemonkey_speakerdeck] [twitter][queencodemonkey_twitter]  
 
-<img src="https://developers.google.com/experts/img/user/117030935449976517020.png" alt="Rebecca Franks" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/117030935449976517020.png"
+alt="Rebecca Franks" width="128px" height="128px">  
 **Rebecca Franks**  
 - [GDE: Android][riggaroo_gde_android]  
 - [MaterialIntroTutorial][MaterialIntroTutorial]  
 - [github][riggaroo_github] [blog http][riggaroo_blog_http] [blog https][riggaroo_blog_https] [google+][riggaroo_google_plus] [twitter][riggaroo_twitter] [medium][riggaroo_medium]  
 
-<img src="https://developers.google.com/experts/img/user/114676589005116442609.jpg" alt="Marcos Damasceno" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/114676589005116442609.jpg"
+alt="Marcos Damasceno" width="128px" height="128px">  
 **Marcos Damasceno**  
 - [GDE: Android][marcospaulo_gde_android]  
 - [github][marcospaulo_github] [speakerdeck][marcospaulo_speakerdeck] [blog][marcospaulo_blog] [google+][marcospaulo_google_plus] [twitter][marcospaulo_twitter]  
 
-<img src="https://developers.google.com/experts/img/user/114900087322925521514.jpg" alt="Hassan Abid" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/114900087322925521514.jpg"
+alt="Hassan Abid" width="128px" height="128px">  
 **Hassan Abid**  
 - [GDE: Android][hassanabidpk_gde_android]  
 - [blog][hassanabidpk_blog] [google+][hassanabidpk_google_plus] [github][hassanabidpk_github] [twitter][hassanabidpk_twitter] [medium][hassanabidpk_medium]  
 
-<img src="https://developers.google.com/experts/img/user/109811245384932244476.jpg" alt="Taeho Kim" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/109811245384932244476.jpg"
+alt="Taeho Kim" width="128px" height="128px">  
 **Taeho Kim**  
 - [GDE: Android][TaehoKim_gde_android]  
 - [blog][TaehoKim_blog] [github][TaehoKim_github] [google+][TaehoKim_google_plus] [twitter][TaehoKim_twitter]  
 
-<img src="https://developers.google.com/experts/img/user/111506150056810311045.jpg" alt="SeongUg Jung" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/111506150056810311045.jpg"
+alt="SeongUg Jung" width="128px" height="128px">  
 **SeongUg Jung**  
 - [GDE: Android][SeongUgJung_gde_android]  
 - [medium][SeongUgJung_medium] [post][SeongUgJung_post] [google+][SeongUgJung_google_plus] [github][SeongUgJung_github] [slideshare][SeongUgJung_slideshare]  
 
-<img src="https://developers.google.com/experts/img/user/115345196808548870115.jpg" alt="Henry Tao" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/115345196808548870115.jpg"
+alt="Henry Tao" width="128px" height="128px">  
 **Henry Tao**  
 - [GDE: Android][henrytao_me_gde_android]  
 - libraries: [smooth-app-bar-layout][smooth_app_bar_layout]  
 - [github][henrytao_me_github] [blog][henrytao_me_blog] [twitter][henrytao_me_twitter] [google+][henrytao_me_google_plus]  
 
-<img src="https://developers.google.com/experts/img/user/106183159594179737258.jpg" alt="Lisa Wray" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/106183159594179737258.jpg"
+alt="Lisa Wray" width="128px" height="128px">  
 **Lisa Wray**  
 - [GDE: Android][lisawray_gde_android]  
 - libraries: [passwordview][passwordview]  
 - totorial: [fontbinding][fontbinding]  
 - [github][lisawray_github] [blog][lisawray_blog] [twitter][lisawray_twitter] [google+][lisawray_google_plus] [speakerdeck][lisawray_speakerdeck] [Genius][lisawray_genius]  
 
-<img src="https://developers.google.com/experts/img/user/114663590489584785944.jpg" alt="Orhan Obut" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/114663590489584785944.jpg"
+alt="Orhan Obut" width="128px" height="128px">  
 **Orhan Obut**  
 - [GDE: Android][orhanobut_gde_android]  
 - libraries: [logger][logger] [dialogplus][dialogplus] [hawk][hawk]  
 - [github][orhanobut_github] [blog][orhanobut_blog] [twitter][orhanobut_twitter] [google+][orhanobut_google_plus] [stackoverflow][orhanobut_stackoverflow] [medium][orhanobut_medium]  
 
-<img src="https://developers.google.com/experts/img/user/109673287110815740267.jpg" alt="Hasan Hosgel" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/109673287110815740267.jpg"
+alt="Hasan Hosgel" width="128px" height="128px">  
 **Hasan Hosgel**  
 - [GDE: Android][alosdev_gde_android]
 - [github][alosdev_github] [twitter][alosdev_twitter] [medium][alosdev_medium] [google+][alosdev_google_plus]  
 
-<img src="https://developers.google.com/experts/img/user/103611787113795014440.png" alt="Huỳnh Quang Thảo" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/103611787113795014440.png"
+alt="Huỳnh Quang Thảo" width="128px" height="128px">  
 **Huỳnh Quang Thảo**  
 - [GDE: Android][hqt_gde_android]  
 - [github][hqt_github] [medium][hqt_medium] [google+][hqt_google_plus]  
 
-<img src="https://developers.google.com/experts/img/user/115756181955040594344.jpg" alt="Corey Latislaw" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/115756181955040594344.jpg"
+alt="Corey Latislaw" width="128px" height="128px">  
 **Corey Latislaw**  
 - [GDE: Android][coreylatislaw_gde_android]  
 - [github][coreylatislaw_github] [blog][coreylatislaw_blog] [google+][coreylatislaw_google_plus] [twitter][coreylatislaw_twitter] [medium][coreylatislaw_medium]  
 
-<img src="https://developers.google.com/experts/img/user/115951232735022848319.jpg" alt="Hieu Hua" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/115951232735022848319.jpg"
+alt="Hieu Hua" width="128px" height="128px">  
 **Hieu Hua**  
 - [GDE: Android][rockerhieu_gde_android]  
 - libraries: [emojicon][emojicon]  
 - [github][rockerhieu_github] [google+][rockerhieu_google_plus] [blog][rockerhieu_blog]  
 
-<img src="https://developers.google.com/experts/img/user/106174285549131209971.png" alt="Scott Alexander-Bown" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/106174285549131209971.png"
+alt="Scott Alexander-Bown" width="128px" height="128px">  
 **Scott Alexander-Bown**  
 - [GDE: Android][scottyab_gde_android]  
 - libraries: [secure-preferences][secure_preferences]  
 - [blog][scottyab_blog] [google+][scottyab_google_plus] [github][scottyab_github] [twitter][scottyab_twitter] [medium][scottyab_medium]  
 
-<img src="https://developers.google.com/experts/img/user/111651036625207787207.png" alt="Ataul Munim" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/111651036625207787207.png"
+alt="Ataul Munim" width="128px" height="128px">  
 **Ataul Munim**  
 - [GDE: Android][ataulm_gde_android]  
 - [github][ataulm_github] [blog][ataulm_blog] [google+][ataulm_google_plus] [twitter][ataulm_twitter] [medium][ataulm_medium]  
 
-<img src="https://developers.google.com/experts/img/user/100209197190804978583.jpg" alt="Yonatan Levin" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/100209197190804978583.jpg"
+alt="Yonatan Levin" width="128px" height="128px">  
 **Yonatan Levin**  
 - [GDE: Android][parahall_gde_android]  
 - [github][parahall_github] [google+][parahall_google_plus] [twitter][parahall_twitter] [slideshare][parahall_slideshare] [medium][parahall_medium]  
 
-<img src="https://developers.google.com/experts/img/user/101750999751535976358.jpg" alt="Israel Ferrer Camacho" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/101750999751535976358.jpg"
+alt="Israel Ferrer Camacho" width="128px" height="128px">  
 **Israel Ferrer Camacho**  
 - [GDE: Android][rallat_gde_android]  
 - project: [EffectiveAndroid][EffectiveAndroid]  
 - [github][rallat_github] [blog][rallat_blog] [google+][rallat_google_plus] [twitter][rallat_twitter] [medium][rallat_medium]  
 
-<img src="https://developers.google.com/experts/img/user/113274777496409585387.png" alt="Dario Mungoi" width="128px" height="128px">  
+<img
+src="https://developers.google.com/experts/img/user/113274777496409585387.png"
+alt="Dario Mungoi" width="128px" height="128px">  
 **Dario Mungoi**  
 - [GDE: Android][dariomungoi_gde_android]  
 - [github][dariomungoi_github] [blog][dariomungoi_blog] [google+][dariomungoi_google_plus] [twitter][dariomungoi_twitter] [medium][dariomungoi_medium]  
 
-<img src="https://avatars1.githubusercontent.com/u/354227" alt="Paul Burke" width="128px" height="128px">  
+<img src="https://avatars1.githubusercontent.com/u/354227" alt="Paul Burke"
+width="128px" height="128px">  
 **Paul Burke**  
 - libraries: [Android-ItemTouchHelper-Demo][Android_ItemTouchHelper_Demo]  
 - [blog][ipaulpro_blog] [medium][ipaulpro_medium] [google+][ipaulpro_google_plus] [twitter][ipaulpro_twitter] [github][ipaulpro_github]  
 
-<img src="https://avatars1.githubusercontent.com/u/227486" alt="Chris Banes" width="128px" height="128px">  
+<img src="https://avatars1.githubusercontent.com/u/227486" alt="Chris Banes"
+width="128px" height="128px">  
 **Chris Banes**  
 - project: [cheesesquare][cheesesquare] [philm][philm]  [gradle-mvn-push][gradle_mvn_push]  
 - libraries: [PhotoView][PhotoView] [Android-PullToRefresh][Android_PullToRefresh] [ActionBar_PullToRefresh] [ActionBar_PullToRefresh]  
